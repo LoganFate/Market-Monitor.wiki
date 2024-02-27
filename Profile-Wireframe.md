@@ -1,1 +1,1 @@
-![image](https://github.com/LoganFate/Market-Monitor/assets/141653586/15a61df1-198b-4121-ada4-0ad7208e9785)
+![image](https://github.com/LoganFate/Market-Monitor/assets/141653586/46792aa1-e59a-4497-be96-71c9a1fbb3b0)
