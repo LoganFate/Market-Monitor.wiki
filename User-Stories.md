@@ -1,4 +1,4 @@
-### Watchlist/Pinned Articles User Stories
+### Watchlist/Pinned Articles 
 
 #### User Story: Adding Stocks to Watchlist
 - **As a** logged-in user,
@@ -20,7 +20,7 @@
 2. **When** I find the article informative and worth saving,
 3. **Then** I can click a "Pin Article" button to save it to my pinned articles section in my profile.
 
-### Notes/Comments User Stories
+### Notes/Comments 
 
 #### User Story: Adding Notes on Stocks
 - **As a** logged-in user,
