@@ -12,13 +12,14 @@
 - **Update**: Users can place their watchlisted stocks/pinned articles into different categories to organize them in a section in their user profile page.
 - **Delete**: Users can remove stocks/articles from the corresponding sections from their profile. (Add categories to move each stock/article into on these components for possible UPDATE functionality)
 
-#### Planner/Notes sections (2) two separate features that function very similarly:
-**Notes**:
+#### Comments/Notes sections (2) two separate features that function very similarly:
+**Notes/comments**:
 - **Create**: Users can add comments on stocks/articles to benchmark and track trends they are noticing to plan out trading intentions.
 - **Read**: Users can view their notes on stock/article detail pages with dates on when the note was posted.
 - **Update**: Users can edit their notes to add in additional information they receive as events/stocks progress.
 - **Delete**: Users can delete their comments on both of these components at any time.
 
+### Planner section
 **Planner**:
 - **Create**: Users can add daily, weekly, and monthly goals in a planning section of their user profile page.
 - **Read**: Users can view their plans in each corresponding section on their profile page.
